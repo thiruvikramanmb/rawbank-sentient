@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Sentient: start", "type": "shell", "command": ".\\start.bat", "problemMatcher": [], "group": { "kind": "build", "isDefault": true } },
+    { "label": "Sentient: run tests", "type": "shell", "command": "..\\.venv\\Scripts\\python.exe -m pytest -q", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [], "group": { "kind": "test", "isDefault": true } }
+  ]
+}

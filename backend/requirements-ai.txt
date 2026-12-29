@@ -1,0 +1,4 @@
+# Extra: search by meaning (multilingual-e5-small + FAISS, on the CPU). Large download.
+# Python 3.11 to 3.14. FAISS had no Windows package for 3.15 in December 2026.
+faiss-cpu>=1.9
+sentence-transformers>=3.0
